@@ -44,7 +44,7 @@ public abstract class BaseIntegrationTest {
     }
 
     @Autowired
-    private EmailDocumentRepository emailRepository;
+    protected EmailDocumentRepository emailRepository;
 
     @BeforeEach
     void setUp() {

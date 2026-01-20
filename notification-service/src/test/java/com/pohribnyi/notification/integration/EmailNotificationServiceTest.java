@@ -29,9 +29,6 @@ public class EmailNotificationServiceTest extends BaseIntegrationTest {
     @Autowired
     private KafkaOperations<String, EmailMessageDTO> kafkaOperations;
 
-    @Autowired
-    private EmailDocumentRepository emailRepository;
-
     @MockitoBean
     private JavaMailSender mailSender;
 
